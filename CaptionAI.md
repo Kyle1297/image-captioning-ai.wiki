@@ -1,5 +1,3 @@
-# CaptionAI
-
 A fullstack, computer vision and natural language processing web application that allows users, authenticated or otherwise, to automatically caption images and view them immediately online, either publicly or privately.
 
 www.techwithkyle.com
